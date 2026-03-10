@@ -1,0 +1,20 @@
+* {
+    font-style: italic;
+}
+
+.head {
+    background-color: rgb(105, 235, 122);
+}
+.intro {
+    background-color: rgb(107, 205, 218);
+    font-weight: 1000;
+    float: right;
+    text-align: center;
+    text-decoration: wavy;
+}
+
+.bef {
+    padding-top: 300px;
+    margin-bottom: 150px; 
+    text-align: center;
+}
